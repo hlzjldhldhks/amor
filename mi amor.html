@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Emily</title>
+</head>
+<body style="margin:0; background:black; color:white; text-align:center; font-family:Arial;">
+
+  <h1 id="txt">Te quiero Emily con todo mi corazon y ojala duremos mucho  mi bebe  ❤️</h1>
+
+  <button id="btn" onclick="reproducir()">
+    Continuar
+  </button>
+
+  <br><br>
+
+  <video id="v" width="100%" height="100%" style="display:none;">
+    <source src="susto.mp4.mp4" type="video/mp4">
+    Tu navegador no soporta video.
+  </video>
+
+  <script>
+    function reproducir() {
+      document.getElementById('txt').style.display = 'none';
+      document.getElementById('btn').style.display = 'none';
+
+      const video = document.getElementById('v');
+      video.style.display = 'block';
+      video.play(); // ▶️ autoplay permitido por clic
+    }
+  </script>
+
+</body>
+</html>
